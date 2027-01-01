@@ -12,6 +12,12 @@ Selamat datang di **ruanginteraktif** — ruang saya untuk belajar, bereksperime
 - 🎨 **Keahlian:** UI/UX Development
 - 📍 **Negara:** Indonesia
 
+## Keahlian & fokus
+
+![Educational Technology](https://img.shields.io/badge/Educational%20Technology-2563EB?style=for-the-badge)
+![Media Pembelajaran Interaktif](https://img.shields.io/badge/Media%20Pembelajaran%20Interaktif-059669?style=for-the-badge)
+![UI/UX Development](https://img.shields.io/badge/UI%2FUX%20Development-7C3AED?style=for-the-badge)
+
 ## Fokus saya
 
 - Merancang pengalaman belajar yang interaktif dan berpusat pada pengguna
