@@ -25,13 +25,18 @@ Saya suka menjelajahi tools gratis dan open source dari GitHub untuk desain UI/U
 ![FigCraft](https://img.shields.io/badge/FigCraft-111827?style=for-the-badge)
 ![Penpot](https://img.shields.io/badge/Penpot-7B61FF?style=for-the-badge)
 ![Excalidraw](https://img.shields.io/badge/Excalidraw-6965DB?style=for-the-badge)
+![eXeLearning](https://img.shields.io/badge/eXeLearning-0E7490?style=for-the-badge)
+![Lumi](https://img.shields.io/badge/Lumi-F59E0B?style=for-the-badge)
+![ClassQuiz](https://img.shields.io/badge/ClassQuiz-EC4899?style=for-the-badge)
+![Twine](https://img.shields.io/badge/Twine-B91C1C?style=for-the-badge)
 ![H5P](https://img.shields.io/badge/H5P-1299E3?style=for-the-badge)
 ![Moodle](https://img.shields.io/badge/Moodle-F98012?style=for-the-badge)
 ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?style=for-the-badge)
 
 - 🎨 **Desain UI/UX:** FigCraft, Penpot, Excalidraw
-- 🧩 **Media & platform pembelajaran:** H5P, Moodle
+- 🧩 **Media & platform pembelajaran:** eXeLearning, Lumi, ClassQuiz, Twine, H5P, Moodle
 - 💻 **Pengembangan:** Visual Studio Code
+- 📚 **Daftar lengkap:** [daftar-tools-media-pembelajaran](https://github.com/ruanginteraktif/daftar-tools-media-pembelajaran)
 
 ## Fokus saya
 
