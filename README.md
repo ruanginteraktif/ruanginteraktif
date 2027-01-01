@@ -1,16 +1,17 @@
-## Hi there 👋
+# Halo, saya Mas 👋
 
-<!--
-**ruanginteraktif/ruanginteraktif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Selamat datang di **ruanginteraktif** — ruang saya di GitHub untuk belajar, bereksperimen, dan membangun hal-hal interaktif.
 
-Here are some ideas to get you started:
+## Tentang saya
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Sedang belajar dan menjelajahi teknologi interaktif
+- 🛠️ Suka mencoba ide baru dan mengubahnya jadi proyek nyata
+- 🤝 Terbuka untuk belajar dan berkolaborasi
+
+## Yang sedang saya bangun
+
+Proyek-proyek pertama saya akan muncul di sini. Nantikan ya!
+
+---
+
+*Profil ini dibuat bersama Dim Sam, asisten pribadi saya.*
