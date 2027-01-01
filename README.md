@@ -18,6 +18,21 @@ Selamat datang di **ruanginteraktif** — ruang saya untuk belajar, bereksperime
 ![Media Pembelajaran Interaktif](https://img.shields.io/badge/Media%20Pembelajaran%20Interaktif-059669?style=for-the-badge)
 ![UI/UX Development](https://img.shields.io/badge/UI%2FUX%20Development-7C3AED?style=for-the-badge)
 
+## Tools gratis & open source
+
+Saya suka menjelajahi tools gratis dan open source dari GitHub untuk desain UI/UX dan media pembelajaran interaktif.
+
+![FigCraft](https://img.shields.io/badge/FigCraft-111827?style=for-the-badge)
+![Penpot](https://img.shields.io/badge/Penpot-7B61FF?style=for-the-badge)
+![Excalidraw](https://img.shields.io/badge/Excalidraw-6965DB?style=for-the-badge)
+![H5P](https://img.shields.io/badge/H5P-1299E3?style=for-the-badge)
+![Moodle](https://img.shields.io/badge/Moodle-F98012?style=for-the-badge)
+![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?style=for-the-badge)
+
+- 🎨 **Desain UI/UX:** FigCraft, Penpot, Excalidraw
+- 🧩 **Media & platform pembelajaran:** H5P, Moodle
+- 💻 **Pengembangan:** Visual Studio Code
+
 ## Fokus saya
 
 - Merancang pengalaman belajar yang interaktif dan berpusat pada pengguna
